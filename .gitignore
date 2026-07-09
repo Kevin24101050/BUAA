@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local runtime/cache files
+*.tmp
+*.log
+*.bak
+*.matplotlib/
+docx_render_*/
+
+# Experiment data and generated figures
+*.csv
+outputs/
+biosignal_csv_test/
+nanostat_data_*.pdf
+nanostat_data_*.png
+nanostat_data_*.svg
+nanostat_*_nature.pdf
+nanostat_*_nature.png
+nanostat_*_nature.svg
+chapter4_left_panel_only.png
+four_va_panels_combined.png

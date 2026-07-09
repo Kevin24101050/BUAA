@@ -1,0 +1,5 @@
+bleak
+websocket-client
+numpy
+pandas
+matplotlib
